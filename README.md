@@ -10,4 +10,8 @@ Plain HTML, CSS and JavaScript, with no build step. To see it locally:
 python3 -m http.server
 ```
 
-GitHub Pages serves it from the root of `main`. The typeface is Archivo, self-hosted under the SIL Open Font License (`fonts/OFL.txt`). Control panel screenshots come from OpenAudio BeBoB MAFW.
+GitHub Pages serves it from the root of `main`. Control panel screenshots come from OpenAudio BeBoB MAFW.
+
+## License
+
+[PolyForm Noncommercial 1.0.0](LICENSE): free to use, change and share for personal and non-profit purposes. Commercial use is not permitted. The Archivo typeface is not covered: it keeps its own license, the SIL Open Font License (`fonts/OFL.txt`).
