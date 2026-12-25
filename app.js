@@ -1,10 +1,19 @@
 // The interface in the hero: same box, three software states.
 {
-  const captions = {
-    abandoned: "It powers up and every circuit works, but the last driver was written for an older system. To your computer, this box is not there.",
-    driver: "Sound goes in and out on the first pair. The other outputs, the headphone mix and the front knob stay out of reach, because they were only ever set from the maker’s control panel.",
-    panel: "Every input, output and knob answers again. Turn the level: drag it, or use the arrow keys. Nothing inside the box was changed.",
-  };
+  const text = {
+    en: {
+      abandoned: "It powers up and every circuit works, but the last driver was written for an older system. To your computer, this box is not there.",
+      driver: "Sound goes in and out on the first pair. The other outputs, the headphone mix and the front knob stay out of reach, because they were only ever set from the maker’s control panel.",
+      panel: "Every input, output and knob answers again. Turn the level: drag it, or use the arrow keys. Nothing inside the box was changed.",
+      percent: "percent",
+    },
+    pt: {
+      abandoned: "Ela liga e por dentro está tudo funcionando, mas o último driver foi feito pra um sistema mais antigo. Pro seu computador, é como se ela nem estivesse ali.",
+      driver: "O som entra e sai, mas só pelo primeiro par. As outras saídas, a mix do fone e o knob da frente continuam fora do seu alcance, porque só dava pra mexer neles pelo painel de controle do fabricante.",
+      panel: "Todas as entradas, saídas e knobs voltam a responder. Pode girar o Level: arraste ou use as setas do teclado. Dentro da caixa, ninguém mexeu em nada.",
+      percent: "por cento",
+    },
+  }[document.documentElement.lang.slice(0, 2)];
   const SEGMENTS = 12;
   const unit = document.getElementById("unit");
   const bars = document.getElementById("bars");
@@ -68,13 +77,13 @@
     level = Math.round(Math.min(100, Math.max(0, next)));
     knob.style.setProperty("--turn", `${-135 + level * 2.7}deg`);
     knob.setAttribute("aria-valuenow", level);
-    knob.setAttribute("aria-valuetext", `${level} percent`);
+    knob.setAttribute("aria-valuetext", `${level} ${text.percent}`);
     if (!timer) draw();
   }
   function setState(next) {
     state = next;
     unit.dataset.state = next;
-    caption.textContent = captions[next];
+    caption.textContent = text[next];
     knob.tabIndex = next === "panel" ? 0 : -1;
     knob.setAttribute("aria-disabled", String(next !== "panel"));
     run();

@@ -4,6 +4,8 @@ The home page and manifesto of the OpenAudio Project, a community, non-commercia
 
 Projects: [OpenAudio BeBoB MAFW](https://github.com/bhsardinha/OA-BeBoB-MAFW) (M-Audio FireWire). OpenAudio FTDream MAUSB (M-Audio USB) is in development and not public yet.
 
+The site is in English (`index.html`) and Brazilian Portuguese (`pt.html`).
+
 Plain HTML, CSS and JavaScript, with no build step. To see it locally:
 
 ```sh

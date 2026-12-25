@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAudio Project</title>
+<meta name="description" content="Um projeto de comunidade, sem fins comerciais, que refaz os drivers e os painéis de controle de interfaces de áudio que o fabricante largou.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Hardware nenhum merece morrer por falta de software">
+<meta property="og:description" content="O OpenAudio refaz os drivers e os painéis de controle de interfaces de áudio que o fabricante largou.">
+<meta property="og:url" content="https://bhsardinha.github.io/openaudio/pt.html">
+<meta property="og:image" content="https://bhsardinha.github.io/openaudio/img/share-pt.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#a5121c">
+<link rel="alternate" hreflang="en" href="https://bhsardinha.github.io/openaudio/">
+<link rel="alternate" hreflang="pt-BR" href="https://bhsardinha.github.io/openaudio/pt.html">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#manifesto">Ir direto pro manifesto</a>
+
+<header class="hero">
+  <nav class="wrap nav" aria-label="Principal">
+    <a class="name" href="#top" id="top">OpenAudio Project</a>
+    <ul>
+      <li><a href="#manifesto">Manifesto</a></li>
+      <li><a href="#projects">Projetos</a></li>
+      <li><a href="#credits">Créditos</a></li>
+      <li><a href="https://github.com/bhsardinha">GitHub</a></li>
+    </ul>
+    <div class="lang" role="group" aria-label="Idioma">
+      <a href="index.html" lang="en" hreflang="en" aria-label="EN, English">EN</a>
+      <a href="pt.html" lang="pt-BR" hreflang="pt-BR" aria-label="PT, português" aria-current="true">PT</a>
+    </div>
+  </nav>
+
+  <div class="wrap opening">
+    <h1>Hardware nenhum merece morrer por falta de&nbsp;software.</h1>
+    <p>O OpenAudio é um projeto de comunidade que refaz os drivers e os painéis de controle de interfaces de áudio que o fabricante largou pra trás. É de graça, sem fins comerciais e feito às claras. A gente usa IA e engenharia reversa pra botar equipamento bom pra trabalhar de novo.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="unit" id="unit" data-state="abandoned">
+      <i class="screw a"></i><i class="screw b"></i><i class="screw c"></i><i class="screw d"></i>
+
+      <div class="module label" lang="en">
+        <strong>Works Fine</strong>
+        <span>Audio interface</span>
+        <span class="lamps">
+          <span class="lamp power"><i></i>Power</span>
+          <span class="lamp host"><i></i>Host</span>
+        </span>
+      </div>
+
+      <div class="module input" aria-hidden="true">
+        <svg viewBox="0 0 150 150"><use href="#combo"/></svg>
+        <span class="gain"><i class="knob" style="--turn:-40deg"></i>Gain 1</span>
+      </div>
+      <div class="module input second" aria-hidden="true">
+        <svg viewBox="0 0 150 150"><use href="#combo"/></svg>
+        <span class="gain"><i class="knob" style="--turn:25deg"></i>Gain 2</span>
+      </div>
+
+      <div class="module phones" aria-hidden="true">
+        <i class="knob" style="--turn:-10deg"></i>
+        <i class="jack"></i>
+        <span class="lamp cue"><i></i>Phones</span>
+      </div>
+
+      <div class="module meters" aria-hidden="true">
+        <div class="bars" id="bars"></div>
+        <div class="legend"><span>In 1&ndash;4</span><span>Out 1&ndash;4</span></div>
+      </div>
+
+      <div class="module level">
+        <div class="knob big" id="level" role="slider" tabindex="-1" aria-disabled="true" aria-label="Volume de saída" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70" aria-valuetext="70 por cento"></div>
+        <span lang="en">Level</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap control">
+    <fieldset class="switch">
+      <legend>Mude só o software</legend>
+      <label><input type="radio" name="sw" value="abandoned" checked><span>Abandonada</span></label>
+      <label><input type="radio" name="sw" value="driver"><span>Só o driver</span></label>
+      <label><input type="radio" name="sw" value="panel"><span>Driver e painel</span></label>
+    </fieldset>
+    <p class="caption" id="caption" aria-live="polite">Ela liga e por dentro está tudo funcionando, mas o último driver foi feito pra um sistema mais antigo. Pro seu computador, é como se ela nem estivesse ali.</p>
+  </div>
+</header>
+
+<main>
+  <section class="manifesto" id="manifesto">
+    <div class="wrap">
+      <h2>Manifesto</h2>
+
+      <article>
+        <h3>A gente compra equipamento pelo que ele faz</h3>
+        <div>
+          <p>Dá gosto comprar uma interface nova quando ela faz alguma coisa que a antiga não fazia, ou faz melhor. O que a gente não quer é ter que comprar outra só porque uma empresa parou de atualizar o driver, sendo que a nossa ainda funciona e daria conta do recado numa boa no computador que está na mesa hoje.</p>
+          <p>Interface de áudio é pré, conversor e clock. Nada disso para de funcionar porque saiu um sistema operacional novo.</p>
+        </div>
+      </article>
+
+      <article>
+        <h3>Morte por falta de software não devia existir</h3>
+        <div>
+          <p>Tem equipamento que já fez por merecer a aposentadoria. Se o novo traz uma vantagem técnica de verdade, a gente troca, e troca feliz.</p>
+          <p>Mas se não traz nenhuma, cortar o suporte é transformar em lixo uma máquina que funciona e deixar a conta pro dono. O mundo do áudio está cheio de casos assim: interface sem driver e sem painel pra nenhum sistema atual, encostada na gaveta sem defeito nenhum. Foi por isso que a gente começou por aqui.</p>
+        </div>
+      </article>
+
+      <article>
+        <h3>A IA corta pros dois lados</h3>
+        <div>
+          <p>IA é faca de dois gumes, e corta pra todo lado. Com as mesmas ferramentas que as empresas usam pra fazer mais com menos gente, o dono de uma interface consegue estudar um driver abandonado há dez anos e escrever outro pra pôr no lugar.</p>
+          <p>Pra gente, ela também tem que servir pra empurrar o capital na direção da invenção de verdade. Se quem é dono consegue desfazer a escassez artificial, só sobra um jeito de vender equipamento novo: fazer equipamento que dê vontade de ter. Criem desejo. Parem de fabricar necessidade.</p>
+        </div>
+      </article>
+
+      <article>
+        <h3>O fabricante não perde nada</h3>
+        <div>
+          <p>Essas empresas vendem hardware. O driver e o painel são o que faz o hardware andar: dava pra baixar de graça e, sem a interface, não servem pra nada. E toda interface que a gente suporta já foi fabricada, vendida e paga.</p>
+          <p>Dizer que isso dá prejuízo é como dizer que:</p>
+          <ul class="analogies">
+            <li>botar um som novo num carro de dez anos prejudica quem fez o carro</li>
+            <li>trocar as cordas prejudica quem fez a guitarra</li>
+            <li>trocar as válvulas prejudica quem fez o amplificador</li>
+          </ul>
+        </div>
+      </article>
+
+      <article>
+        <h3>Isso aqui não é um negócio</h3>
+        <div>
+          <p>Nada aqui está à venda e ninguém ganha um centavo com isso. Se tem algum dinheiro nessa história, é o que você deixa de gastar trocando uma coisa que funciona.</p>
+          <p>A licença vai na mesma linha. Pode usar, mexer e passar adiante o nosso trabalho, desde que seja pra uso pessoal ou sem fins lucrativos. Uso comercial não pode, seja de quem for.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="half" id="panels">
+    <div class="wrap">
+      <div class="half-text">
+        <h2>O driver é só metade do serviço</h2>
+        <div>
+          <p>Mixer, roteamento, o que vai pro fone, clock, modo digital: nessas interfaces, boa parte disso acontece dentro da própria caixa, e quem manda é o painel de controle do fabricante. Sem o painel, você perde esses recursos, mesmo com um driver que toca som.</p>
+          <p>Muito driver feito pela comunidade para no som. Refazer o painel inteiro, modelo por modelo, é a marca deste projeto.</p>
+        </div>
+      </div>
+      <figure>
+        <img src="img/advanced-monitor.webp" width="1860" height="977" alt="A janela Advanced da FireWire 1814 no modo Monitor: um fader por entrada, três mixes de cue e um quadro pra cada saída de linha e de fone.">
+        <figcaption>A janela Advanced da FireWire 1814, montando mixes de cue separadas dentro da própria interface. Imagem do modo demo.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="wrap">
+      <h2>Projetos</h2>
+
+      <article class="project">
+        <header>
+          <svg class="port" viewBox="0 0 64 64" aria-hidden="true"><path d="M18 5h28a3 3 0 0 1 3 3v38L39 59H25L15 46V8a3 3 0 0 1 3-3z"/><path class="in" d="M27 14h10v32H27z"/></svg>
+          <div>
+            <h3>OpenAudio BeBoB MAFW</h3>
+            <p>Interfaces FireWire da M-Audio no macOS 10.13 ao 15, em Macs Intel</p>
+          </div>
+        </header>
+
+        <div class="project-body">
+          <div class="text">
+            <p>O último driver oficial é de 2014. Ele derruba o macOS 10.13.6, e o painel de controle só existe em 32 bits. O nosso foi escrito do zero: driver de 64 bits, um painel pra cada modelo e um instalador, tudo conferido com o driver original e com interfaces de verdade.</p>
+            <p>De quebra, saíram dois aplicativos. O <a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/openaudio-glue/README.md">OpenAudio Glue</a> põe uma cadeia de gravação com jeitão analógico na FireWire 1814, e o <a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/openaudio-riddle/README.md">OpenAudio Riddle</a> edita os presets do teclado da Ozonic.</p>
+          </div>
+          <div class="before">
+            <h4>Antes de instalar</h4>
+            <p>É experimental e feito em casa. O driver não é assinado, então o macOS só carrega se você afrouxar ou desligar a Proteção da Integridade do Sistema (SIP). Não funciona em Apple Silicon nem no macOS 26.</p>
+          </div>
+        </div>
+
+        <div class="models">
+          <fieldset>
+            <legend>Qual é a sua?</legend>
+            <input type="radio" name="model" id="m1" checked><label for="m1">FireWire 1814</label>
+            <input type="radio" name="model" id="m2"><label for="m2">FireWire Audiophile</label>
+            <input type="radio" name="model" id="m3"><label for="m3">FireWire 410</label>
+            <input type="radio" name="model" id="m4"><label for="m4">Ozonic</label>
+          </fieldset>
+          <div class="stage">
+            <figure class="s1">
+              <img src="img/panel-1814.webp" width="1272" height="675" alt="Página Mixer do painel refeito, com uma FireWire 1814: canais que vêm do computador, entradas analógicas e ADAT, controle de volume.">
+              <figcaption><b>18 entradas, 14 saídas, até 192&nbsp;kHz.</b> ADAT e S/PDIF, duas saídas de fone e uma janela Advanced pra monitoração, console e periféricos externos.</figcaption>
+            </figure>
+            <figure class="s2 side">
+              <img src="img/panel-audiophile.webp" width="823" height="675" loading="lazy" alt="Página Mixer do painel refeito, com uma FireWire Audiophile.">
+              <figcaption><b>4 entradas, 6 saídas, até 96&nbsp;kHz.</b> S/PDIF coaxial, bus auxiliar e fone com a chave A/B da frente. Imagem do modo demo.</figcaption>
+            </figure>
+            <figure class="s3 side">
+              <img src="img/panel-410.webp" width="874" height="723" loading="lazy" alt="Página Mixer do painel refeito, com uma FireWire 410: cinco canais que vêm do computador e dois pares de entrada.">
+              <figcaption><b>4 entradas, 10 saídas, até 192&nbsp;kHz.</b> Oito saídas analógicas, S/PDIF coaxial ou óptico, e o fone pode receber qualquer combinação de buses.</figcaption>
+            </figure>
+            <figure class="s4 side">
+              <img src="img/panel-ozonic.webp" width="647" height="615" loading="lazy" alt="Página Mixer do painel refeito, com uma Ozonic, no modo demo.">
+              <figcaption><b>4 entradas, 4 saídas, até 96&nbsp;kHz, num teclado de 37 teclas.</b> Um voluntário confirmou pela primeira vez numa Ozonic de verdade em dezembro de 2026. Imagem do modo demo.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <ul class="links">
+          <li><a class="main" href="https://github.com/bhsardinha/OA-BeBoB-MAFW">Abrir o repositório</a></li>
+          <li><a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/releases">Baixar uma versão</a></li>
+          <li><a href="https://www.youtube.com/watch?v=8KF8jSjwMV0">Ver o vídeo de 76 segundos</a></li>
+          <li><a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/docs/system-map/README.md">Ler as anotações da engenharia reversa (em inglês)</a></li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <header>
+          <svg class="port" viewBox="0 0 64 64" aria-hidden="true"><path d="M20 7h24l11 11v36a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3V18z"/><path class="in" d="M22 25h20v18H22z"/></svg>
+          <div>
+            <h3>OpenAudio FTDream MAUSB</h3>
+            <p>Interfaces USB Fast Track da M-Audio, feito pro macOS 10.13 em diante, em Macs Intel</p>
+          </div>
+        </header>
+        <div class="project-body">
+          <div class="text">
+            <p>A mesma ideia, agora no USB, e o caso mais gritante de todos. A porta FireWire sumiu mesmo dos computadores. O USB nunca foi embora, e ainda assim os últimos drivers da M-Audio pra essas quatro interfaces são de 2014 e 2018. Sozinho, o macOS não consegue tocar nem gravar por elas.</p>
+            <p>Esse também foi escrito do zero: driver de áudio sem extensão de kernel, driver MIDI pras duas Ultra, painel de controle e instalador. O painel foi feito pra comandar o mixer que fica dentro da interface, com uma mix separada pra cada par de saídas, reverb e delay, matriz de roteamento, cenas salvas, clock e uma página que junta várias interfaces num dispositivo só.</p>
+          </div>
+          <div class="before">
+            <h4>Em que pé está</h4>
+            <p>Em desenvolvimento, e ainda não foi testado com uma interface de verdade. Até agora só rodou com interfaces emuladas, em Macs Intel com macOS 10.13.6 e 14.8.9. Se você tem uma dessas quatro, <a href="#join">pode ajudar a mudar isso</a>.</p>
+            <h4>Antes de instalar</h4>
+            <p>É experimental e feito em casa. O driver não é assinado, precisa da Proteção da Integridade do Sistema (SIP) desligada e não pode rodar junto com o driver da própria M-Audio. O pacote até tem código pra Apple Silicon, mas ninguém testou ainda.</p>
+          </div>
+        </div>
+
+        <div class="models">
+          <fieldset>
+            <legend>Qual é a sua?</legend>
+            <input type="radio" name="usb-model" id="u1" checked><label for="u1">Fast Track Ultra 8R</label>
+            <input type="radio" name="usb-model" id="u2"><label for="u2">Fast Track Ultra</label>
+            <input type="radio" name="usb-model" id="u3"><label for="u3">Fast Track C400</label>
+            <input type="radio" name="usb-model" id="u4"><label for="u4">Fast Track C600</label>
+          </fieldset>
+          <div class="stage">
+            <figure class="s1 side">
+              <img src="img/panel-ultra-8r.webp" width="1202" height="820" loading="lazy" alt="Página Mix do painel com uma Fast Track Ultra 8R, desenhada como uma mesa de som: oito entradas, oito canais que vêm do Mac, mandadas de efeito e a seção master.">
+              <figcaption><b>8 entradas, 8 saídas, até 96&nbsp;kHz.</b> Oito prés de microfone, duas saídas de fone, S/PDIF e MIDI. O painel tem dois visuais; este é o de mesa de som. Ainda não testado numa interface de verdade. Imagem do modo demo.</figcaption>
+            </figure>
+            <figure class="s2 side">
+              <img src="img/panel-ultra.webp" width="1264" height="820" loading="lazy" alt="Página Mix do painel com uma Fast Track Ultra, no visual flat.">
+              <figcaption><b>8 entradas, 8 saídas, até 96&nbsp;kHz.</b> Quatro prés de microfone, duas saídas de fone, S/PDIF e MIDI. É o mesmo mixer, no visual flat do painel. Ainda não testado numa interface de verdade. Imagem do modo demo.</figcaption>
+            </figure>
+            <figure class="s3 side">
+              <img src="img/panel-c400.webp" width="904" height="820" loading="lazy" alt="Página Mix do painel com uma Fast Track C400: quatro entradas e seis canais que vêm do Mac.">
+              <figcaption><b>4 entradas, 6 saídas, até 96&nbsp;kHz.</b> Dois prés de microfone, três mixes estéreo, uma saída de fone, S/PDIF e MIDI. Ainda não testado numa interface de verdade. Imagem do modo demo.</figcaption>
+            </figure>
+            <figure class="s4 side">
+              <img src="img/panel-c600.webp" width="1144" height="820" loading="lazy" alt="Página Settings do painel com uma Fast Track C600: clock, latência, knob master e as teclas que os botões Multi e de transporte mandam.">
+              <figcaption><b>6 entradas, 8 saídas, até 96&nbsp;kHz.</b> Quatro prés de microfone, duas saídas de fone, S/PDIF e MIDI. Em Settings você escolhe o que o knob master controla e quais teclas os botões da frente mandam. Ainda não testado numa interface de verdade. Imagem do modo demo.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="credits" id="credits">
+    <div class="wrap">
+      <h2>Quem abriu o caminho</h2>
+      <p class="intro">Anos antes de a gente chegar, o pessoal do Linux já mantinha esses equipamentos vivos. A gente conferiu o nosso trabalho com o deles, e quer levar o que eles tornaram possível pra mais gente e mais sistemas.</p>
+      <dl>
+        <div><dt><a href="https://github.com/torvalds/linux/tree/master/sound/firewire/bebob">ALSA snd-bebob</a></dt><dd>O driver do kernel Linux pras interfaces BeBoB, incluindo as da M-Audio.</dd></div>
+        <div><dt><a href="https://github.com/alsa-project/snd-firewire-ctl-services">snd-firewire-ctl-services</a></dt><dd>O trabalho do ALSA pra preservar os protocolos de controle dos equipamentos de áudio FireWire.</dd></div>
+        <div><dt><a href="https://github.com/ojsl1/libffado">FFADO</a></dt><dd>Áudio FireWire no Linux, com um mixer que já atendia esses quatro modelos da M-Audio.</dd></div>
+        <div><dt><a href="https://github.com/mbprado/macfw">macfw</a></dt><dd>Um projeto independente pra macOS que cuida da FireWire 410 e da 1814, com painel de controle próprio.</dd></div>
+        <div><dt><a href="https://github.com/apple-oss-distributions/IOFireWireFamily">IOFireWireFamily</a></dt><dd>O código que a própria Apple publicou da parte de FireWire do macOS.</dd></div>
+        <div><dt><a href="https://ghidra-sre.org">Ghidra</a></dt><dd>A ferramenta de engenharia reversa que a gente usou pra ler os drivers originais.</dd></div>
+        <div><dt><a href="https://github.com/torvalds/linux/tree/master/sound/usb">ALSA snd-usb-audio</a></dt><dd>O driver de áudio USB do kernel Linux. Foi com ele que a gente conferiu se tinha entendido direito o protocolo das Fast Track.</dd></div>
+        <div><dt><a href="https://linux-hardware.org">linux-hardware.org</a> e alsa-devel</dt><dd>Onde donos de interfaces Fast Track postaram os descritores e as capturas USB que serviram de base pro nosso trabalho.</dd></div>
+        <div><dt><a href="https://github.com/isaacmateosv/ghostbox-revenant">ghostbox-revenant</a>, <a href="https://github.com/Sumilator/Edirol-UA25-macOS">Edirol-UA25-macOS</a> e <a href="https://github.com/Mehdalon/xone4d-mac-driver">xone4d-mac-driver</a></dt><dd>Drivers independentes que mostraram que dá pra ter áudio USB no macOS sem extensão de kernel.</dd></div>
+        <div><dt><a href="https://github.com/airwindows/airwindows">Airwindows</a></dt><dd>Os plug-ins de código aberto do Chris Johnson, que estão por trás dos estágios de válvula, mesa e fita do Glue.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="join" id="join">
+    <div class="wrap">
+      <h2>Tem uma encostada na gaveta?</h2>
+      <div>
+        <p>Se você tem uma FireWire 1814, Audiophile, 410 ou Ozonic, baixe, teste e conte pra gente o que deu. Se a sua é uma FireWire Solo, ProFire Lightbridge, ProjectMix I/O ou NRV10, ela ainda não é suportada, e sem alguém que tenha uma não tem como.</p>
+        <a class="main" href="https://github.com/bhsardinha/OA-BeBoB-MAFW/issues">Abrir uma issue de FireWire no GitHub</a>
+        <p class="next">Se você tem uma Fast Track Ultra 8R, Ultra, C400 ou C600, pode ser a primeira pessoa a rodar o nosso driver USB numa de verdade. Diga pra gente qual é o modelo, qual é o seu Mac e qual macOS você usa.</p>
+        <a class="main" href="https://github.com/bhsardinha/openaudio/issues">Abrir uma issue de Fast Track no GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Criado por Bernardo Sardinha, com o Claude (Anthropic).</p>
+    <p>O que é do próprio projeto, inclusive este site, está sob a <a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/LICENSE">PolyForm Noncommercial License 1.0.0</a>. O que é de terceiros continua com a licença original.</p>
+    <p>Este é um projeto independente. Não foi feito, endossado nem tem suporte da M-Audio, inMusic, Avid, Apple, BridgeCo ou Dream. Os nomes dos produtos são marcas dos seus donos. O software original da M-Audio continua sendo dos donos dele; o <a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/NOTICE.md">aviso (em inglês)</a> lista o que está incluído e o que não está.</p>
+  </div>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a5a5c"/><stop offset="1" stop-color="#1c1c1e"/></linearGradient>
+    <symbol id="combo" viewBox="0 0 150 150">
+      <circle cx="75" cy="75" r="72" fill="url(#ring)"/>
+      <circle cx="75" cy="75" r="62" fill="#161617"/>
+      <circle cx="75" cy="75" r="50" fill="#262628"/>
+      <circle cx="75" cy="79" r="20" fill="#050505"/>
+      <path d="M57 79a18 18 0 0 1 36 0" fill="none" stroke="#6b6b6e" stroke-width="3"/>
+      <circle cx="44" cy="62" r="6" fill="#050505"/><circle cx="106" cy="62" r="6" fill="#050505"/><circle cx="75" cy="114" r="6" fill="#050505"/>
+      <rect x="64" y="17" width="22" height="13" rx="3" fill="#8d8d90"/>
+    </symbol>
+  </defs>
+</svg>
+<script src="app.js"></script>
+</body>
+</html>
