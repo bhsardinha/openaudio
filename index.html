@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAudio Project</title>
+<meta name="description" content="A community, non-commercial project that rebuilds the drivers and control panels of audio interfaces their makers stopped supporting.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="No hardware should die of software">
+<meta property="og:description" content="OpenAudio rebuilds the drivers and control panels of audio interfaces their makers stopped supporting.">
+<meta property="og:url" content="https://bhsardinha.github.io/openaudio/">
+<meta property="og:image" content="https://bhsardinha.github.io/openaudio/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#a5121c">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#manifesto">Skip to the manifesto</a>
+
+<header class="hero">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="name" href="#top" id="top">OpenAudio Project</a>
+    <ul>
+      <li><a href="#manifesto">Manifesto</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#credits">Credits</a></li>
+      <li><a href="https://github.com/bhsardinha">GitHub</a></li>
+    </ul>
+  </nav>
+
+  <div class="wrap opening">
+    <h1>No hardware should die of&nbsp;software.</h1>
+    <p>OpenAudio is a community project that rebuilds the drivers and control panels of audio interfaces their makers walked away from. It is free, non-commercial and developed in the open, using AI and reverse engineering to put working hardware back to work.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="unit" id="unit" data-state="abandoned">
+      <i class="screw a"></i><i class="screw b"></i><i class="screw c"></i><i class="screw d"></i>
+
+      <div class="module label">
+        <strong>Works Fine</strong>
+        <span>Audio interface</span>
+        <span class="lamps">
+          <span class="lamp power"><i></i>Power</span>
+          <span class="lamp host"><i></i>Host</span>
+        </span>
+      </div>
+
+      <div class="module input" aria-hidden="true">
+        <svg viewBox="0 0 150 150"><use href="#combo"/></svg>
+        <span class="gain"><i class="knob" style="--turn:-40deg"></i>Gain 1</span>
+      </div>
+      <div class="module input second" aria-hidden="true">
+        <svg viewBox="0 0 150 150"><use href="#combo"/></svg>
+        <span class="gain"><i class="knob" style="--turn:25deg"></i>Gain 2</span>
+      </div>
+
+      <div class="module phones" aria-hidden="true">
+        <i class="knob" style="--turn:-10deg"></i>
+        <i class="jack"></i>
+        <span class="lamp cue"><i></i>Phones</span>
+      </div>
+
+      <div class="module meters" aria-hidden="true">
+        <div class="bars" id="bars"></div>
+        <div class="legend"><span>In 1&ndash;4</span><span>Out 1&ndash;4</span></div>
+      </div>
+
+      <div class="module level">
+        <div class="knob big" id="level" role="slider" tabindex="-1" aria-disabled="true" aria-label="Output level" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70" aria-valuetext="70 percent"></div>
+        <span>Level</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap control">
+    <fieldset class="switch">
+      <legend>Change only the software</legend>
+      <label><input type="radio" name="sw" value="abandoned" checked><span>Abandoned</span></label>
+      <label><input type="radio" name="sw" value="driver"><span>Driver only</span></label>
+      <label><input type="radio" name="sw" value="panel"><span>Driver and panel</span></label>
+    </fieldset>
+    <p class="caption" id="caption" aria-live="polite">It powers up and every circuit works, but the last driver was written for an older system. To your computer, this box is not there.</p>
+  </div>
+</header>
+
+<main>
+  <section class="manifesto" id="manifesto">
+    <div class="wrap">
+      <h2>Manifesto</h2>
+
+      <article>
+        <h3>We buy hardware for what it does</h3>
+        <div>
+          <p>We want to buy a new interface because it does something new, or does something better. We don&rsquo;t want to buy one because a company stopped updating the driver of the one we have, when that one still works and would work perfectly well with the computer on our desk today.</p>
+          <p>An audio interface is preamps, converters and a clock. None of that stops working because an operating system moved on.</p>
+        </div>
+      </article>
+
+      <article>
+        <h3>Death by software should not exist</h3>
+        <div>
+          <p>Some hardware earns its retirement. When the replacement brings a real technical advantage, we&rsquo;ll be glad to upgrade.</p>
+          <p>When it brings none, ending support turns a working machine into waste and hands its owner the bill. Audio is full of these: interfaces with no driver and no control panel for any current system, sitting in drawers with nothing wrong with them. That is why we started here.</p>
+        </div>
+      </article>
+
+      <article>
+        <h3>AI cuts both ways</h3>
+        <div>
+          <p>AI is a double-edged sword, and it cuts in every direction. The same tools companies use to do more with fewer people let an owner study a driver abandoned a decade ago and write its replacement.</p>
+          <p>We think it should also be used to push capital toward real invention. If owners can undo artificial scarcity, the way left to sell us new hardware is to make hardware we want. Create desire. Stop manufacturing need.</p>
+        </div>
+      </article>
+
+      <article>
+        <h3>The maker loses nothing</h3>
+        <div>
+          <p>These companies sell hardware. The driver and the panel are the part that makes the hardware run: they were free to download and they do nothing without the box. Every box we support was already built, sold and paid for.</p>
+          <p>Calling this harm is like saying that:</p>
+          <ul class="analogies">
+            <li>a new radio in a ten-year-old car hurts the company that built the car</li>
+            <li>new strings hurt the company that built the guitar</li>
+            <li>new tubes hurt the company that built the amp</li>
+          </ul>
+        </div>
+      </article>
+
+      <article>
+        <h3>This is not a business</h3>
+        <div>
+          <p>Nothing here is for sale and nobody earns anything from it. If money comes into it at all, it&rsquo;s the money you don&rsquo;t spend replacing something that works.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="half" id="panels">
+    <div class="wrap">
+      <div class="half-text">
+        <h2>A driver is half the job</h2>
+        <div>
+          <p>Mixer, routing, headphone source, clock, digital mode: on these interfaces much of it happens inside the box, and you set it from the maker&rsquo;s control panel. Lose the panel and you lose those features, even with a driver that plays sound.</p>
+          <p>Community drivers often stop at the sound. Rebuilding the whole panel, model by model, is what sets this project apart.</p>
+        </div>
+      </div>
+      <figure>
+        <img src="img/advanced-monitor.webp" width="1860" height="977" alt="The Advanced window for the FireWire 1814 in Monitor mode: a fader per input, three cue mixes and an output card for each line and headphone output.">
+        <figcaption>The Advanced window for the FireWire 1814, building separate cue mixes inside the interface. Shown in demo mode.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+
+      <article class="project">
+        <header>
+          <svg class="port" viewBox="0 0 64 64" aria-hidden="true"><path d="M18 5h28a3 3 0 0 1 3 3v38L39 59H25L15 46V8a3 3 0 0 1 3-3z"/><path class="in" d="M27 14h10v32H27z"/></svg>
+          <div>
+            <h3>OpenAudio BeBoB MAFW</h3>
+            <p>M-Audio FireWire interfaces on macOS 10.13 to 15, on Intel Macs</p>
+          </div>
+        </header>
+
+        <div class="project-body">
+          <div class="text">
+            <p>The last official driver dates from 2014. It crashes macOS 10.13.6, and its control panel is 32-bit only. This one is written from scratch: a 64-bit driver, a control panel for each model and an installer, checked against the original driver and real hardware.</p>
+            <p>Two companion apps came out of it. <a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/openaudio-glue/README.md">OpenAudio Glue</a> adds an analog-style recording chain to the FireWire 1814, and <a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/openaudio-riddle/README.md">OpenAudio Riddle</a> edits the Ozonic&rsquo;s keyboard presets.</p>
+          </div>
+          <div class="before">
+            <h4>Before you install</h4>
+            <p>It is experimental homebrew. The driver is unsigned, so macOS only loads it with System Integrity Protection lowered or off. Apple Silicon and macOS 26 are not supported.</p>
+          </div>
+        </div>
+
+        <div class="models">
+          <fieldset>
+            <legend>Pick your interface</legend>
+            <input type="radio" name="model" id="m1" checked><label for="m1">FireWire 1814</label>
+            <input type="radio" name="model" id="m2"><label for="m2">FireWire Audiophile</label>
+            <input type="radio" name="model" id="m3"><label for="m3">FireWire 410</label>
+            <input type="radio" name="model" id="m4"><label for="m4">Ozonic</label>
+          </fieldset>
+          <div class="stage">
+            <figure class="s1">
+              <img src="img/panel-1814.webp" width="1272" height="675" alt="Mixer page of the rebuilt control panel with a FireWire 1814: software returns, analog and ADAT inputs, level control.">
+              <figcaption><b>18 in, 14 out, up to 192&nbsp;kHz.</b> ADAT and S/PDIF, two headphone outputs, and an Advanced window for monitoring, console and outboard work.</figcaption>
+            </figure>
+            <figure class="s2">
+              <img src="img/panel-audiophile.webp" width="823" height="675" loading="lazy" alt="Mixer page of the rebuilt control panel with a FireWire Audiophile.">
+              <figcaption><b>4 in, 6 out, up to 96&nbsp;kHz.</b> Coaxial S/PDIF, aux bus, headphones with the front A/B switch. Shown in demo mode.</figcaption>
+            </figure>
+            <figure class="s3">
+              <img src="img/panel-410.webp" width="874" height="723" loading="lazy" alt="Mixer page of the rebuilt control panel with a FireWire 410: five software returns and two input pairs.">
+              <figcaption><b>4 in, 10 out, up to 192&nbsp;kHz.</b> Eight analog outputs, coaxial or optical S/PDIF, headphones fed from any mix of buses.</figcaption>
+            </figure>
+            <figure class="s4">
+              <img src="img/panel-ozonic.webp" width="647" height="615" loading="lazy" alt="Mixer page of the rebuilt control panel with an Ozonic, in demo mode.">
+              <figcaption><b>4 in, 4 out, up to 96&nbsp;kHz, in a 37-key keyboard.</b> First confirmed on a real unit by a volunteer in December 2026. Shown in demo mode.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <ul class="links">
+          <li><a class="main" href="https://github.com/bhsardinha/OA-BeBoB-MAFW">Open the repository</a></li>
+          <li><a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/releases">Download a release</a></li>
+          <li><a href="https://www.youtube.com/watch?v=8KF8jSjwMV0">Watch the 76-second video</a></li>
+          <li><a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/docs/system-map/README.md">Read the reverse-engineering notes</a></li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <header>
+          <svg class="port" viewBox="0 0 64 64" aria-hidden="true"><path d="M20 7h24l11 11v36a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3V18z"/><path class="in" d="M22 25h20v18H22z"/></svg>
+          <div>
+            <h3>OpenAudio FTDream MAUSB</h3>
+            <p>M-Audio USB interfaces</p>
+          </div>
+        </header>
+        <div class="project-body">
+          <div class="text">
+            <p>The same idea for USB, and the clearest case of all. FireWire ports did disappear from computers. USB never went away, yet these interfaces have no driver and no control panel for modern systems.</p>
+          </div>
+          <div class="before">
+            <h4>Where it stands</h4>
+            <p>In development. The repository is not public yet and will be linked here when it is.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="credits" id="credits">
+    <div class="wrap">
+      <h2>Standing on their foundations</h2>
+      <p class="intro">Linux developers were keeping this hardware alive years before we arrived. We checked our work against theirs, and we want to take what they made possible to more people and more systems.</p>
+      <dl>
+        <div><dt><a href="https://github.com/torvalds/linux/tree/master/sound/firewire/bebob">ALSA snd-bebob</a></dt><dd>The Linux kernel driver for BeBoB interfaces, M-Audio&rsquo;s included.</dd></div>
+        <div><dt><a href="https://github.com/alsa-project/snd-firewire-ctl-services">snd-firewire-ctl-services</a></dt><dd>ALSA&rsquo;s effort to preserve the control protocols of FireWire audio units.</dd></div>
+        <div><dt><a href="https://github.com/ojsl1/libffado">FFADO</a></dt><dd>FireWire audio for Linux, with a mixer that already covered these four M-Audio models.</dd></div>
+        <div><dt><a href="https://github.com/mbprado/macfw">macfw</a></dt><dd>An independent macOS project for the FireWire 410 and 1814, with its own control panel.</dd></div>
+        <div><dt><a href="https://github.com/apple-oss-distributions/IOFireWireFamily">IOFireWireFamily</a></dt><dd>Apple&rsquo;s published source for the FireWire stack in macOS.</dd></div>
+        <div><dt><a href="https://ghidra-sre.org">Ghidra</a></dt><dd>The reverse-engineering suite we used to read the original driver.</dd></div>
+        <div><dt><a href="https://github.com/airwindows/airwindows">Airwindows</a></dt><dd>Chris Johnson&rsquo;s open-source plug-ins, behind the tube, desk and tape stages in Glue.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="join" id="join">
+    <div class="wrap">
+      <h2>Got one in a drawer?</h2>
+      <div>
+        <p>If you own a FireWire 1814, Audiophile, 410 or Ozonic, try the release and tell us what happened. If you own a FireWire Solo, ProFire Lightbridge, ProjectMix I/O or NRV10, we don&rsquo;t support it yet, and we can&rsquo;t without someone who has one.</p>
+        <a class="main" href="https://github.com/bhsardinha/OA-BeBoB-MAFW/issues">Open an issue on GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Created by Bernardo Sardinha, with Claude (Anthropic).</p>
+    <p>OpenAudio BeBoB MAFW is licensed under <a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/LICENSE">PolyForm Noncommercial 1.0.0</a>: free to use, change and share for personal and non-profit purposes.</p>
+    <p>This is an independent project, not made, endorsed or supported by M-Audio, inMusic, Avid, Apple or BridgeCo. Product names are trademarks of their owners. The original M-Audio software remains the property of its owners; the <a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/NOTICE.md">notice</a> lists what is included and what is not.</p>
+  </div>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a5a5c"/><stop offset="1" stop-color="#1c1c1e"/></linearGradient>
+    <symbol id="combo" viewBox="0 0 150 150">
+      <circle cx="75" cy="75" r="72" fill="url(#ring)"/>
+      <circle cx="75" cy="75" r="62" fill="#161617"/>
+      <circle cx="75" cy="75" r="50" fill="#262628"/>
+      <circle cx="75" cy="79" r="20" fill="#050505"/>
+      <path d="M57 79a18 18 0 0 1 36 0" fill="none" stroke="#6b6b6e" stroke-width="3"/>
+      <circle cx="44" cy="62" r="6" fill="#050505"/><circle cx="106" cy="62" r="6" fill="#050505"/><circle cx="75" cy="114" r="6" fill="#050505"/>
+      <rect x="64" y="17" width="22" height="13" rx="3" fill="#8d8d90"/>
+    </symbol>
+  </defs>
+</svg>
+<script src="app.js"></script>
+</body>
+</html>
