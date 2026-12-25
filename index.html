@@ -191,15 +191,15 @@
               <img src="img/panel-1814.webp" width="1272" height="675" alt="Mixer page of the rebuilt control panel with a FireWire 1814: software returns, analog and ADAT inputs, level control.">
               <figcaption><b>18 in, 14 out, up to 192&nbsp;kHz.</b> ADAT and S/PDIF, two headphone outputs, and an Advanced window for monitoring, console and outboard work.</figcaption>
             </figure>
-            <figure class="s2">
+            <figure class="s2 side">
               <img src="img/panel-audiophile.webp" width="823" height="675" loading="lazy" alt="Mixer page of the rebuilt control panel with a FireWire Audiophile.">
               <figcaption><b>4 in, 6 out, up to 96&nbsp;kHz.</b> Coaxial S/PDIF, aux bus, headphones with the front A/B switch. Shown in demo mode.</figcaption>
             </figure>
-            <figure class="s3">
+            <figure class="s3 side">
               <img src="img/panel-410.webp" width="874" height="723" loading="lazy" alt="Mixer page of the rebuilt control panel with a FireWire 410: five software returns and two input pairs.">
               <figcaption><b>4 in, 10 out, up to 192&nbsp;kHz.</b> Eight analog outputs, coaxial or optical S/PDIF, headphones fed from any mix of buses.</figcaption>
             </figure>
-            <figure class="s4">
+            <figure class="s4 side">
               <img src="img/panel-ozonic.webp" width="647" height="615" loading="lazy" alt="Mixer page of the rebuilt control panel with an Ozonic, in demo mode.">
               <figcaption><b>4 in, 4 out, up to 96&nbsp;kHz, in a 37-key keyboard.</b> First confirmed on a real unit by a volunteer in December 2026. Shown in demo mode.</figcaption>
             </figure>
@@ -219,16 +219,47 @@
           <svg class="port" viewBox="0 0 64 64" aria-hidden="true"><path d="M20 7h24l11 11v36a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3V18z"/><path class="in" d="M22 25h20v18H22z"/></svg>
           <div>
             <h3>OpenAudio FTDream MAUSB</h3>
-            <p>M-Audio USB interfaces</p>
+            <p>M-Audio Fast Track USB interfaces, built for macOS 10.13 and later on Intel Macs</p>
           </div>
         </header>
         <div class="project-body">
           <div class="text">
-            <p>The same idea for USB, and the clearest case of all. FireWire ports did disappear from computers. USB never went away, yet these interfaces have no driver and no control panel for modern systems.</p>
+            <p>The same idea for USB, and the clearest case of all. FireWire ports did disappear from computers. USB never went away, yet M-Audio&rsquo;s last drivers for these four interfaces date from 2014 and 2018, and macOS cannot play or record through them by itself.</p>
+            <p>This one is written from scratch too: an audio driver with no kernel extension, a MIDI driver for the two Ultras, a control panel and an installer. The panel is built to run the mixer inside the interface, with a separate mix for each output pair, reverb and delay, a routing matrix, saved scenes, the clock, and a page that joins several units into one device.</p>
           </div>
           <div class="before">
             <h4>Where it stands</h4>
-            <p>In development. The repository is not public yet and will be linked here when it is.</p>
+            <p>In development, and not yet tried with a real interface. So far it has run only with emulated ones, on Intel Macs with macOS 10.13.6 and 14.8.9. The repository is not public yet and will be linked here when it is.</p>
+            <h4>Before you install</h4>
+            <p>There is nothing to download yet. When there is, it will be experimental homebrew: unsigned, with System Integrity Protection off, and unable to run next to M-Audio&rsquo;s own driver. The build contains Apple Silicon code, but nobody has tried it there.</p>
+          </div>
+        </div>
+
+        <div class="models">
+          <fieldset>
+            <legend>Pick your interface</legend>
+            <input type="radio" name="usb-model" id="u1" checked><label for="u1">Fast Track Ultra 8R</label>
+            <input type="radio" name="usb-model" id="u2"><label for="u2">Fast Track Ultra</label>
+            <input type="radio" name="usb-model" id="u3"><label for="u3">Fast Track C400</label>
+            <input type="radio" name="usb-model" id="u4"><label for="u4">Fast Track C600</label>
+          </fieldset>
+          <div class="stage">
+            <figure class="s1 side">
+              <img src="img/panel-ultra-8r.webp" width="1202" height="820" loading="lazy" alt="Mix page of the control panel with a Fast Track Ultra 8R, drawn like a mixing desk: eight inputs, eight channels from the Mac, effect sends and a master section.">
+              <figcaption><b>8 in, 8 out, up to 96&nbsp;kHz.</b> Eight microphone preamps, two headphone outputs, S/PDIF and MIDI. The panel has two looks; this is the desk. Not yet tested on a real unit. Shown in demo mode.</figcaption>
+            </figure>
+            <figure class="s2 side">
+              <img src="img/panel-ultra.webp" width="1264" height="820" loading="lazy" alt="Mix page of the control panel with a Fast Track Ultra, in the flat look.">
+              <figcaption><b>8 in, 8 out, up to 96&nbsp;kHz.</b> Four microphone preamps, two headphone outputs, S/PDIF and MIDI. The same mixer, in the panel&rsquo;s flat look. Not yet tested on a real unit. Shown in demo mode.</figcaption>
+            </figure>
+            <figure class="s3 side">
+              <img src="img/panel-c400.webp" width="904" height="820" loading="lazy" alt="Mix page of the control panel with a Fast Track C400: four inputs and six channels from the Mac.">
+              <figcaption><b>4 in, 6 out, up to 96&nbsp;kHz.</b> Two microphone preamps, three stereo mixes, one headphone output, S/PDIF and MIDI. Not yet tested on a real unit. Shown in demo mode.</figcaption>
+            </figure>
+            <figure class="s4 side">
+              <img src="img/panel-c600.webp" width="1144" height="820" loading="lazy" alt="Settings page of the control panel with a Fast Track C600: clock, latency, master knob, and the keys sent by the Multi and transport buttons.">
+              <figcaption><b>6 in, 8 out, up to 96&nbsp;kHz.</b> Four microphone preamps, two headphone outputs, S/PDIF and MIDI. Settings chooses what the master knob controls and which keys the front buttons send. Not yet tested on a real unit. Shown in demo mode.</figcaption>
+            </figure>
           </div>
         </div>
       </article>
@@ -245,7 +276,10 @@
         <div><dt><a href="https://github.com/ojsl1/libffado">FFADO</a></dt><dd>FireWire audio for Linux, with a mixer that already covered these four M-Audio models.</dd></div>
         <div><dt><a href="https://github.com/mbprado/macfw">macfw</a></dt><dd>An independent macOS project for the FireWire 410 and 1814, with its own control panel.</dd></div>
         <div><dt><a href="https://github.com/apple-oss-distributions/IOFireWireFamily">IOFireWireFamily</a></dt><dd>Apple&rsquo;s published source for the FireWire stack in macOS.</dd></div>
-        <div><dt><a href="https://ghidra-sre.org">Ghidra</a></dt><dd>The reverse-engineering suite we used to read the original driver.</dd></div>
+        <div><dt><a href="https://ghidra-sre.org">Ghidra</a></dt><dd>The reverse-engineering suite we used to read the original drivers.</dd></div>
+        <div><dt><a href="https://github.com/torvalds/linux/tree/master/sound/usb">ALSA snd-usb-audio</a></dt><dd>The Linux kernel driver for USB audio, which we checked our reading of the Fast Track protocol against.</dd></div>
+        <div><dt><a href="https://linux-hardware.org">linux-hardware.org</a> and alsa-devel</dt><dd>Where owners of Fast Track interfaces posted the USB descriptors and captures we worked from.</dd></div>
+        <div><dt><a href="https://github.com/isaacmateosv/ghostbox-revenant">ghostbox-revenant</a>, <a href="https://github.com/Sumilator/Edirol-UA25-macOS">Edirol-UA25-macOS</a> and <a href="https://github.com/Mehdalon/xone4d-mac-driver">xone4d-mac-driver</a></dt><dd>Independent drivers that showed USB audio can work on macOS without a kernel extension.</dd></div>
         <div><dt><a href="https://github.com/airwindows/airwindows">Airwindows</a></dt><dd>Chris Johnson&rsquo;s open-source plug-ins, behind the tube, desk and tape stages in Glue.</dd></div>
       </dl>
     </div>
@@ -266,7 +300,7 @@
   <div class="wrap">
     <p>Created by Bernardo Sardinha, with Claude (Anthropic).</p>
     <p>The project&rsquo;s own work, this site included, is under the <a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/LICENSE">PolyForm Noncommercial License 1.0.0</a>. Third-party parts keep their own licenses.</p>
-    <p>This is an independent project, not made, endorsed or supported by M-Audio, inMusic, Avid, Apple or BridgeCo. Product names are trademarks of their owners. The original M-Audio software remains the property of its owners; the <a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/NOTICE.md">notice</a> lists what is included and what is not.</p>
+    <p>This is an independent project, not made, endorsed or supported by M-Audio, inMusic, Avid, Apple, BridgeCo or Dream. Product names are trademarks of their owners. The original M-Audio software remains the property of its owners; the <a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/NOTICE.md">notice</a> lists what is included and what is not.</p>
   </div>
 </footer>
 
