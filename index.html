@@ -122,6 +122,15 @@
       </article>
 
       <article>
+        <h3>What&rsquo;s missing now is the will</h3>
+        <div>
+          <p>A fix, an update or a new feature used to take months, sometimes years. Today it takes goodwill, one person who doesn&rsquo;t need to be a specialist, and a few minutes.</p>
+          <p>So the usual reasons for doing nothing, that there is no financial incentive or that too few people still use the product, no longer hold. The cost is close to zero. What is left is a choice, and we would be glad to see the makers choose to do it.</p>
+          <p>If they would rather not, we will.</p>
+        </div>
+      </article>
+
+      <article>
         <h3>The maker loses nothing</h3>
         <div>
           <p>These companies sell hardware. The driver and the panel are the part that makes the hardware run: they were free to download and they do nothing without the box. Every box we support was already built, sold and paid for.</p>
@@ -232,7 +241,7 @@
         <div class="project-body">
           <div class="text">
             <p>M-Audio&rsquo;s Mac software for the 2626 stopped in 2014. macOS blocks the driver, and the control panel and the background program that loads your routing into the interface are 32-bit only. Without that program, the 2626 shows up on a newer Mac and plays in silence.</p>
-            <p>This one is not written from scratch. It is M-Audio&rsquo;s own driver with its faults corrected, among them a crash at startup and the silence after a sample rate change. The panel and the background program are rebuilt in 64 bits, and the panel keeps the original&rsquo;s look. New here are six studio presets with printable routing guides, undo and redo, and a menu bar icon.</p>
+            <p>This one is not written from scratch. It is M-Audio&rsquo;s own driver with its faults corrected, among them a crash at startup and the silence after a sample rate change. The panel and the background program are rebuilt in 64 bits, and the panel opens with the original&rsquo;s look and controls. New here are the Enhanced mode, six studio presets with printable routing guides, undo and redo, and a menu bar icon.</p>
           </div>
           <div class="before">
             <h4>Before you install</h4>
@@ -240,23 +249,40 @@
           </div>
         </div>
 
+        <div class="enhanced">
+          <h4>Enhanced mode: the router M-Audio never gave you</h4>
+          <p>The original panel routes the outputs, in stereo pairs, and stops there. Enhanced opens up the rest of the interface, one mono channel at a time. It is a choice in the Window menu: the panel starts in Original, and you can switch back whenever you like without losing your routes.</p>
+          <dl>
+            <div><dt>Any source, any destination</dt><dd>Connect analog, ADAT, S/PDIF, DAW playback, the aux sends and the mixer&rsquo;s output to any output and any DAW input, in mono or stereo. The mixer&rsquo;s 18 channels take any input or DAW channel.</dd></div>
+            <div><dt>Aux mixes and loopback into your DAW</dt><dd>Record a headphone mix, a submix or the whole mixer, already summed inside the 2626, with no cable from an output back to an input. Any DAW output can loop back too, so one program records what another plays.</dd></div>
+            <div><dt>Routings you can save</dt><dd>Name a matrix, save it and bring it back from a menu. Reset returns to M-Audio&rsquo;s factory routing, and undo takes back either one.</dd></div>
+            <div><dt>A mixer that says what it is playing</dt><dd>An amber display on every channel shows its source: ANLG 1, ADAT A3, DAW 17. Click it to choose another.</dd></div>
+            <div><dt>Copy one headphone mix to the next</dt><dd>Copy, paste, duplicate or clear a whole aux row, so the singer&rsquo;s mix becomes the starting point for the drummer&rsquo;s. This one works in Original too.</dd></div>
+          </dl>
+        </div>
+
         <div class="models">
           <fieldset>
             <legend>Look around the panel</legend>
-            <input type="radio" name="dice-page" id="d1" checked><label for="d1">Mixer</label>
-            <input type="radio" name="dice-page" id="d2"><label for="d2">Router</label>
-            <input type="radio" name="dice-page" id="d3"><label for="d3">Settings</label>
+            <input type="radio" name="dice-page" id="d1" checked><label for="d1">Enhanced router</label>
+            <input type="radio" name="dice-page" id="d2"><label for="d2">Enhanced mixer</label>
+            <input type="radio" name="dice-page" id="d3"><label for="d3">Original router</label>
+            <input type="radio" name="dice-page" id="d4"><label for="d4">Settings</label>
           </fieldset>
           <div class="stage">
             <figure class="s1 side">
-              <img src="img/panel-2626-mixer.webp" width="1400" height="941" loading="lazy" alt="Mixer page of the rebuilt control panel for the ProFire 2626: 18 channels with meters, three rows of aux sends, pan, mute, solo and faders.">
-              <figcaption><b>26 in, 26 out at 44.1 and 48&nbsp;kHz.</b> Eight preamps, two headphone outputs, two ADAT ports and S/PDIF. The mixer inside the box has 18 channels and up to seven stereo aux sends. Shown with an example setup.</figcaption>
+              <img src="img/panel-2626-matrix.webp" width="1400" height="985" loading="lazy" alt="Enhanced router of the ProFire 2626 panel: a matrix with sources in rows and the 26 DAW inputs in columns. Aux sends 1 to 3 and Mixer Out are connected to DAW inputs 17 to 24, and DAW playback to 25 and 26.">
+              <figcaption><b>One click, one connection.</b> Sources are rows, destinations are columns. Here three aux mixes and the mixer&rsquo;s output go to DAW inputs 17 to 24, and a loopback fills 25 and 26. Outputs and mixer inputs have the same kind of table. Shown with an example setup.</figcaption>
             </figure>
             <figure class="s2 side">
-              <img src="img/panel-2626-router.webp" width="1400" height="985" loading="lazy" alt="Router page of the panel: a source menu for each pair of analog, ADAT and S/PDIF outputs, the active inputs and the order of the input channels.">
-              <figcaption><b>A source for every pair of outputs.</b> Send them an input, the mixer, an aux send or channels from the Mac, and choose the order in which the inputs reach your DAW. Shown with an example setup.</figcaption>
+              <img src="img/panel-2626-mixer-enhanced.webp" width="1400" height="941" loading="lazy" alt="Enhanced mixer of the panel: 18 channels, each with an amber display naming its source, meters, three rows of aux sends, pan, mute, solo and faders.">
+              <figcaption><b>Every channel names its source.</b> The mixer inside the box has 18 channels and up to seven stereo aux sends. The 2626 itself has 26 inputs and 26 outputs at 44.1 and 48&nbsp;kHz, with eight preamps, two headphone outputs, two ADAT ports and S/PDIF. Shown with an example setup.</figcaption>
             </figure>
             <figure class="s3 side">
+              <img src="img/panel-2626-router.webp" width="1400" height="985" loading="lazy" alt="Router page of the panel: a source menu for each pair of analog, ADAT and S/PDIF outputs, the active inputs and the order of the input channels.">
+              <figcaption><b>The original, as you know it.</b> A source for every pair of outputs, in the layout M-Audio designed. Send them an input, the mixer, an aux send or channels from the Mac, and choose the order in which the inputs reach your DAW. Shown with an example setup.</figcaption>
+            </figure>
+            <figure class="s4 side">
               <img src="img/panel-2626-settings.webp" width="1400" height="881" loading="lazy" alt="Settings page of the panel: clock source, sample rate, optical port, master volume knob, meters and standalone mode.">
               <figcaption><b>Clock, volume knob and standalone mode.</b> Choose which outputs the front knob controls, and how the 2626 behaves as a converter with no computer connected. Shown with an example setup.</figcaption>
             </figure>
@@ -266,6 +292,7 @@
         <ul class="links">
           <li><a class="main" href="https://github.com/bhsardinha/OA-DICE-MAFW">Open the repository</a></li>
           <li><a href="https://github.com/bhsardinha/OA-DICE-MAFW/releases">Download a release</a></li>
+          <li><a href="https://github.com/bhsardinha/OA-DICE-MAFW/blob/main/docs/ENHANCED.md">Learn the Enhanced mode</a></li>
           <li><a href="https://github.com/bhsardinha/OA-DICE-MAFW/blob/main/docs/DRIVER.md">Read what was wrong in the driver</a></li>
         </ul>
       </article>

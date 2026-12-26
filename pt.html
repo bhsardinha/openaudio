@@ -123,6 +123,15 @@
       </article>
 
       <article>
+        <h3>Agora só falta querer</h3>
+        <div>
+          <p>Antes, uma correção, uma atualização ou um recurso novo levava meses, às vezes anos. Hoje é questão de boa vontade, de uma pessoa que nem precisa ser especialista e de alguns minutos.</p>
+          <p>Por isso, as justificativas de sempre pra não fazer nada, que não há incentivo financeiro ou que pouca gente ainda usa o produto, já não se sustentam. O custo é praticamente zero. O que sobra é uma escolha, e a gente ia adorar ver os fabricantes escolherem fazer.</p>
+          <p>Se eles preferirem não fazer, a gente faz.</p>
+        </div>
+      </article>
+
+      <article>
         <h3>O fabricante não perde nada</h3>
         <div>
           <p>Essas empresas vendem hardware. O driver e o painel são o que faz o hardware andar: dava pra baixar de graça e, sem a interface, não servem pra nada. E toda interface que a gente suporta já foi fabricada, vendida e paga.</p>
@@ -233,7 +242,7 @@
         <div class="project-body">
           <div class="text">
             <p>O software da M-Audio pra 2626 no Mac parou em 2014. O macOS bloqueia o driver, e tanto o painel de controle quanto o programa que carrega o seu roteamento na interface só existem em 32 bits. Sem esse programa, a 2626 até aparece num Mac mais novo, mas fica muda.</p>
-            <p>Esse não foi escrito do zero. É o driver da própria M-Audio com os defeitos corrigidos, entre eles a pane na hora de ligar o Mac e o silêncio depois de trocar a taxa de amostragem. O painel e o tal programa foram refeitos em 64 bits, e o painel continua com a cara do original. De novidade, tem seis presets de estúdio com guias de roteamento pra imprimir, desfazer e refazer, e um ícone na barra de menus.</p>
+            <p>Esse não foi escrito do zero. É o driver da própria M-Audio com os defeitos corrigidos, entre eles a pane na hora de ligar o Mac e o silêncio depois de trocar a taxa de amostragem. O painel e o tal programa foram refeitos em 64 bits, e o painel abre com a cara e os controles do original. De novidade, tem o modo Enhanced, seis presets de estúdio com guias de roteamento pra imprimir, desfazer e refazer, e um ícone na barra de menus.</p>
           </div>
           <div class="before">
             <h4>Antes de instalar</h4>
@@ -241,23 +250,40 @@
           </div>
         </div>
 
+        <div class="enhanced">
+          <h4>Modo Enhanced: o roteador que a M-Audio ficou devendo</h4>
+          <p>O painel original roteia as saídas, em pares estéreo, e para por aí. O Enhanced abre o resto da interface, um canal mono de cada vez. E só usa quem quer: o painel abre no modo Original, você troca pelo menu Window e volta quando quiser, sem perder as rotas.</p>
+          <dl>
+            <div><dt>Qualquer fonte, qualquer destino</dt><dd>Dá pra ligar entradas analógicas, ADAT, S/PDIF, canais da DAW, mandadas auxiliares e a saída do mixer em qualquer saída e em qualquer entrada da DAW, em mono ou estéreo. Já os 18 canais do mixer recebem qualquer entrada ou canal da DAW.</dd></div>
+            <div><dt>Auxiliares e loopback direto na DAW</dt><dd>Grave a mix do fone, uma submix ou o mixer inteiro, já somados dentro da 2626, sem puxar cabo da saída de volta pra entrada. Qualquer saída da DAW também pode voltar em loopback: o que um programa toca, o outro grava.</dd></div>
+            <div><dt>Roteamentos que você salva</dt><dd>Dê um nome pra matriz, salve e chame de volta por um menu. O Reset volta pro roteamento de fábrica da M-Audio e, se bater o arrependimento, é só desfazer.</dd></div>
+            <div><dt>Um mixer que mostra o que está tocando</dt><dd>Cada canal tem um visor âmbar com a fonte dele: ANLG 1, ADAT A3, DAW 17. Pra trocar, é só clicar no visor.</dd></div>
+            <div><dt>Uma mix de fone vira a próxima</dt><dd>Copie, cole, duplique ou limpe uma fileira inteira de auxiliar: a mix do cantor já serve de ponto de partida pra do baterista. Essa funciona no modo Original também.</dd></div>
+          </dl>
+        </div>
+
         <div class="models">
           <fieldset>
             <legend>Dê uma volta pelo painel</legend>
-            <input type="radio" name="dice-page" id="d1" checked><label for="d1">Mixer</label>
-            <input type="radio" name="dice-page" id="d2"><label for="d2">Router</label>
-            <input type="radio" name="dice-page" id="d3"><label for="d3">Settings</label>
+            <input type="radio" name="dice-page" id="d1" checked><label for="d1">Router Enhanced</label>
+            <input type="radio" name="dice-page" id="d2"><label for="d2">Mixer Enhanced</label>
+            <input type="radio" name="dice-page" id="d3"><label for="d3">Router Original</label>
+            <input type="radio" name="dice-page" id="d4"><label for="d4">Settings</label>
           </fieldset>
           <div class="stage">
             <figure class="s1 side">
-              <img src="img/panel-2626-mixer.webp" width="1400" height="941" loading="lazy" alt="Página Mixer do painel refeito da ProFire 2626: 18 canais com medidores, três fileiras de mandadas auxiliares, pan, mute, solo e faders.">
-              <figcaption><b>26 entradas, 26 saídas a 44,1 e 48&nbsp;kHz.</b> Oito prés, duas saídas de fone, duas portas ADAT e S/PDIF. O mixer que fica dentro da interface tem 18 canais e até sete mandadas auxiliares estéreo. Imagem com uma configuração de exemplo.</figcaption>
+              <img src="img/panel-2626-matrix.webp" width="1400" height="985" loading="lazy" alt="Router do modo Enhanced no painel da ProFire 2626: uma matriz com as fontes nas linhas e as 26 entradas da DAW nas colunas. As auxiliares 1 a 3 e a saída do mixer estão ligadas nas entradas 17 a 24 da DAW, e o som da DAW volta na 25 e na 26.">
+              <figcaption><b>Um clique, uma ligação.</b> As fontes ficam nas linhas, os destinos nas colunas. Aqui, três mixes de auxiliar e a saída do mixer vão pras entradas 17 a 24 da DAW, e um loopback ocupa a 25 e a 26. As saídas e as entradas do mixer têm uma tabela igual a essa. Imagem com uma configuração de exemplo.</figcaption>
             </figure>
             <figure class="s2 side">
-              <img src="img/panel-2626-router.webp" width="1400" height="985" loading="lazy" alt="Página Router do painel: um menu de fonte pra cada par de saídas analógicas, ADAT e S/PDIF, as entradas ativas e a ordem dos canais de entrada.">
-              <figcaption><b>Uma fonte pra cada par de saídas.</b> Pode ser uma entrada, o mixer, uma mandada auxiliar ou canais que vêm do Mac. E é você quem escolhe em que ordem as entradas chegam na sua DAW. Imagem com uma configuração de exemplo.</figcaption>
+              <img src="img/panel-2626-mixer-enhanced.webp" width="1400" height="941" loading="lazy" alt="Mixer do modo Enhanced: 18 canais, cada um com um visor âmbar que mostra a fonte, medidores, três fileiras de mandadas auxiliares, pan, mute, solo e faders.">
+              <figcaption><b>Cada canal diz de onde vem o som.</b> O mixer que fica dentro da interface tem 18 canais e até sete mandadas auxiliares estéreo. A 2626 em si tem 26 entradas e 26 saídas a 44,1 e 48&nbsp;kHz, com oito prés, duas saídas de fone, duas portas ADAT e S/PDIF. Imagem com uma configuração de exemplo.</figcaption>
             </figure>
             <figure class="s3 side">
+              <img src="img/panel-2626-router.webp" width="1400" height="985" loading="lazy" alt="Página Router do painel: um menu de fonte pra cada par de saídas analógicas, ADAT e S/PDIF, as entradas ativas e a ordem dos canais de entrada.">
+              <figcaption><b>O original, do jeito que você conhece.</b> Uma fonte pra cada par de saídas, no layout que a M-Audio desenhou. Pode ser uma entrada, o mixer, uma mandada auxiliar ou canais que vêm do Mac. E é você quem escolhe em que ordem as entradas chegam na sua DAW. Imagem com uma configuração de exemplo.</figcaption>
+            </figure>
+            <figure class="s4 side">
               <img src="img/panel-2626-settings.webp" width="1400" height="881" loading="lazy" alt="Página Settings do painel: fonte de clock, taxa de amostragem, porta óptica, knob de volume, medidores e modo standalone.">
               <figcaption><b>Clock, knob de volume e modo standalone.</b> Dá pra escolher quais saídas o knob da frente controla e como a 2626 trabalha de conversor, sem computador nenhum ligado nela. Imagem com uma configuração de exemplo.</figcaption>
             </figure>
@@ -267,6 +293,7 @@
         <ul class="links">
           <li><a class="main" href="https://github.com/bhsardinha/OA-DICE-MAFW">Abrir o repositório</a></li>
           <li><a href="https://github.com/bhsardinha/OA-DICE-MAFW/releases">Baixar uma versão</a></li>
+          <li><a href="https://github.com/bhsardinha/OA-DICE-MAFW/blob/main/docs/ENHANCED.md">Aprender a usar o modo Enhanced (em inglês)</a></li>
           <li><a href="https://github.com/bhsardinha/OA-DICE-MAFW/blob/main/docs/DRIVER.md">Ler o que estava errado no driver (em inglês)</a></li>
         </ul>
       </article>
