@@ -2,7 +2,7 @@
 
 The home page and manifesto of the OpenAudio Project, a community, non-commercial effort to rebuild the drivers and control panels of audio interfaces their makers stopped supporting.
 
-Projects: [OpenAudio BeBoB MAFW](https://github.com/bhsardinha/OA-BeBoB-MAFW) (M-Audio FireWire). OpenAudio FTDream MAUSB (M-Audio USB) is in development and not public yet.
+Projects: [OpenAudio BeBoB MAFW](https://github.com/bhsardinha/OA-BeBoB-MAFW) (M-Audio FireWire) and [OpenAudio DICE MAFW](https://github.com/bhsardinha/OA-DICE-MAFW) (M-Audio ProFire 2626). OpenAudio FTDream MAUSB (M-Audio USB) is in development and not public yet.
 
 The site is in English (`index.html`) and Brazilian Portuguese (`pt.html`).
 
@@ -12,7 +12,7 @@ Plain HTML, CSS and JavaScript, with no build step. To see it locally:
 python3 -m http.server
 ```
 
-GitHub Pages serves it from the root of `main`. Control panel screenshots come from OpenAudio BeBoB MAFW.
+GitHub Pages serves it from the root of `main`. Control panel screenshots come from the projects themselves.
 
 ## License
 

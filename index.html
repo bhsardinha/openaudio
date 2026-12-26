@@ -207,7 +207,7 @@
             </figure>
             <figure class="s4 side">
               <img src="img/panel-ozonic.webp" width="647" height="615" loading="lazy" alt="Mixer page of the rebuilt control panel with an Ozonic, in demo mode.">
-              <figcaption><b>4 in, 4 out, up to 96&nbsp;kHz, in a 37-key keyboard.</b> First confirmed on a real unit by a volunteer in December 2026. Shown in demo mode.</figcaption>
+              <figcaption><b>4 in, 4 out, up to 96&nbsp;kHz, in a 37-key keyboard.</b> Shown in demo mode.</figcaption>
             </figure>
           </div>
         </div>
@@ -217,6 +217,56 @@
           <li><a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/releases">Download a release</a></li>
           <li><a href="https://www.youtube.com/watch?v=8KF8jSjwMV0">Watch the 76-second video</a></li>
           <li><a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/docs/system-map/README.md">Read the reverse-engineering notes</a></li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <header>
+          <svg class="port" viewBox="0 0 64 64" aria-hidden="true"><path d="M18 5h28a3 3 0 0 1 3 3v38L39 59H25L15 46V8a3 3 0 0 1 3-3z"/><path class="in" d="M27 14h10v32H27z"/></svg>
+          <div>
+            <h3>OpenAudio DICE MAFW</h3>
+            <p>The M-Audio ProFire 2626 on macOS 10.13 to 15, on Intel Macs</p>
+          </div>
+        </header>
+
+        <div class="project-body">
+          <div class="text">
+            <p>M-Audio&rsquo;s Mac software for the 2626 stopped in 2014. macOS blocks the driver, and the control panel and the background program that loads your routing into the interface are 32-bit only. Without that program, the 2626 shows up on a newer Mac and plays in silence.</p>
+            <p>This one is not written from scratch. It is M-Audio&rsquo;s own driver with its faults corrected, among them a crash at startup and the silence after a sample rate change. The panel and the background program are rebuilt in 64 bits, and the panel keeps the original&rsquo;s look. New here are six studio presets with printable routing guides, undo and redo, and a menu bar icon.</p>
+          </div>
+          <div class="before">
+            <h4>Before you install</h4>
+            <p>It is experimental homebrew. The driver is unsigned and needs System Integrity Protection off. The installer replaces M-Audio&rsquo;s ProFire software and keeps your settings. Apple Silicon and macOS 26 are not supported.</p>
+          </div>
+        </div>
+
+        <div class="models">
+          <fieldset>
+            <legend>Look around the panel</legend>
+            <input type="radio" name="dice-page" id="d1" checked><label for="d1">Mixer</label>
+            <input type="radio" name="dice-page" id="d2"><label for="d2">Router</label>
+            <input type="radio" name="dice-page" id="d3"><label for="d3">Settings</label>
+          </fieldset>
+          <div class="stage">
+            <figure class="s1 side">
+              <img src="img/panel-2626-mixer.webp" width="1400" height="941" loading="lazy" alt="Mixer page of the rebuilt control panel for the ProFire 2626: 18 channels with meters, three rows of aux sends, pan, mute, solo and faders.">
+              <figcaption><b>26 in, 26 out at 44.1 and 48&nbsp;kHz.</b> Eight preamps, two headphone outputs, two ADAT ports and S/PDIF. The mixer inside the box has 18 channels and up to seven stereo aux sends. Shown with an example setup.</figcaption>
+            </figure>
+            <figure class="s2 side">
+              <img src="img/panel-2626-router.webp" width="1400" height="985" loading="lazy" alt="Router page of the panel: a source menu for each pair of analog, ADAT and S/PDIF outputs, the active inputs and the order of the input channels.">
+              <figcaption><b>A source for every pair of outputs.</b> Send them an input, the mixer, an aux send or channels from the Mac, and choose the order in which the inputs reach your DAW. Shown with an example setup.</figcaption>
+            </figure>
+            <figure class="s3 side">
+              <img src="img/panel-2626-settings.webp" width="1400" height="881" loading="lazy" alt="Settings page of the panel: clock source, sample rate, optical port, master volume knob, meters and standalone mode.">
+              <figcaption><b>Clock, volume knob and standalone mode.</b> Choose which outputs the front knob controls, and how the 2626 behaves as a converter with no computer connected. Shown with an example setup.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <ul class="links">
+          <li><a class="main" href="https://github.com/bhsardinha/OA-DICE-MAFW">Open the repository</a></li>
+          <li><a href="https://github.com/bhsardinha/OA-DICE-MAFW/releases">Download a release</a></li>
+          <li><a href="https://github.com/bhsardinha/OA-DICE-MAFW/blob/main/docs/DRIVER.md">Read what was wrong in the driver</a></li>
         </ul>
       </article>
 
@@ -235,9 +285,9 @@
           </div>
           <div class="before">
             <h4>Where it stands</h4>
-            <p>In development, and not yet tried with a real interface. So far it has run only with emulated ones, on Intel Macs with macOS 10.13.6 and 14.8.9. If you own one of these four, <a href="#join">you can help change that</a>.</p>
+            <p>In development, with no public release yet. If you own one of these four, <a href="#join">you can take part</a>.</p>
             <h4>Before you install</h4>
-            <p>It is experimental homebrew. The driver is unsigned, needs System Integrity Protection off and cannot run next to M-Audio&rsquo;s own driver. The build contains Apple Silicon code, but nobody has tried it there.</p>
+            <p>It is experimental homebrew. The driver is unsigned, needs System Integrity Protection off and cannot run next to M-Audio&rsquo;s own driver.</p>
           </div>
         </div>
 
@@ -252,19 +302,19 @@
           <div class="stage">
             <figure class="s1 side">
               <img src="img/panel-ultra-8r.webp" width="1202" height="820" loading="lazy" alt="Mix page of the control panel with a Fast Track Ultra 8R, drawn like a mixing desk: eight inputs, eight channels from the Mac, effect sends and a master section.">
-              <figcaption><b>8 in, 8 out, up to 96&nbsp;kHz.</b> Eight microphone preamps, two headphone outputs, S/PDIF and MIDI. The panel has two looks; this is the desk. Not yet tested on a real unit. Shown in demo mode.</figcaption>
+              <figcaption><b>8 in, 8 out, up to 96&nbsp;kHz.</b> Eight microphone preamps, two headphone outputs, S/PDIF and MIDI. The panel has two looks; this is the desk. Shown in demo mode.</figcaption>
             </figure>
             <figure class="s2 side">
               <img src="img/panel-ultra.webp" width="1264" height="820" loading="lazy" alt="Mix page of the control panel with a Fast Track Ultra, in the flat look.">
-              <figcaption><b>8 in, 8 out, up to 96&nbsp;kHz.</b> Four microphone preamps, two headphone outputs, S/PDIF and MIDI. The same mixer, in the panel&rsquo;s flat look. Not yet tested on a real unit. Shown in demo mode.</figcaption>
+              <figcaption><b>8 in, 8 out, up to 96&nbsp;kHz.</b> Four microphone preamps, two headphone outputs, S/PDIF and MIDI. The same mixer, in the panel&rsquo;s flat look. Shown in demo mode.</figcaption>
             </figure>
             <figure class="s3 side">
               <img src="img/panel-c400.webp" width="904" height="820" loading="lazy" alt="Mix page of the control panel with a Fast Track C400: four inputs and six channels from the Mac.">
-              <figcaption><b>4 in, 6 out, up to 96&nbsp;kHz.</b> Two microphone preamps, three stereo mixes, one headphone output, S/PDIF and MIDI. Not yet tested on a real unit. Shown in demo mode.</figcaption>
+              <figcaption><b>4 in, 6 out, up to 96&nbsp;kHz.</b> Two microphone preamps, three stereo mixes, one headphone output, S/PDIF and MIDI. Shown in demo mode.</figcaption>
             </figure>
             <figure class="s4 side">
               <img src="img/panel-c600.webp" width="1144" height="820" loading="lazy" alt="Settings page of the control panel with a Fast Track C600: clock, latency, master knob, and the keys sent by the Multi and transport buttons.">
-              <figcaption><b>6 in, 8 out, up to 96&nbsp;kHz.</b> Four microphone preamps, two headphone outputs, S/PDIF and MIDI. Settings chooses what the master knob controls and which keys the front buttons send. Not yet tested on a real unit. Shown in demo mode.</figcaption>
+              <figcaption><b>6 in, 8 out, up to 96&nbsp;kHz.</b> Four microphone preamps, two headphone outputs, S/PDIF and MIDI. Settings chooses what the master knob controls and which keys the front buttons send. Shown in demo mode.</figcaption>
             </figure>
           </div>
         </div>
@@ -279,7 +329,7 @@
       <dl>
         <div><dt><a href="https://github.com/torvalds/linux/tree/master/sound/firewire/bebob">ALSA snd-bebob</a></dt><dd>The Linux kernel driver for BeBoB interfaces, M-Audio&rsquo;s included.</dd></div>
         <div><dt><a href="https://github.com/alsa-project/snd-firewire-ctl-services">snd-firewire-ctl-services</a></dt><dd>ALSA&rsquo;s effort to preserve the control protocols of FireWire audio units.</dd></div>
-        <div><dt><a href="https://github.com/ojsl1/libffado">FFADO</a></dt><dd>FireWire audio for Linux, with a mixer that already covered these four M-Audio models.</dd></div>
+        <div><dt><a href="https://github.com/ojsl1/libffado">FFADO</a></dt><dd>FireWire audio for Linux, with mixers that already covered the ProFire 2626 and the four models of our BeBoB driver.</dd></div>
         <div><dt><a href="https://github.com/mbprado/macfw">macfw</a></dt><dd>An independent macOS project for the FireWire 410 and 1814, with its own control panel.</dd></div>
         <div><dt><a href="https://github.com/apple-oss-distributions/IOFireWireFamily">IOFireWireFamily</a></dt><dd>Apple&rsquo;s published source for the FireWire stack in macOS.</dd></div>
         <div><dt><a href="https://ghidra-sre.org">Ghidra</a></dt><dd>The reverse-engineering suite we used to read the original drivers.</dd></div>
@@ -297,7 +347,9 @@
       <div>
         <p>If you own a FireWire 1814, Audiophile, 410 or Ozonic, try the release and tell us what happened. If you own a FireWire Solo, ProFire Lightbridge, ProjectMix I/O or NRV10, we don&rsquo;t support it yet, and we can&rsquo;t without someone who has one.</p>
         <a class="main" href="https://github.com/bhsardinha/OA-BeBoB-MAFW/issues">Open a FireWire issue on GitHub</a>
-        <p class="next">If you own a Fast Track Ultra 8R, Ultra, C400 or C600, you can be the first to run our USB driver with a real one. Tell us which model you have and which Mac and macOS you use.</p>
+        <p class="next">If you own a ProFire 2626, install the release and tell us how it runs, and which Mac and macOS you use.</p>
+        <a class="main" href="https://github.com/bhsardinha/OA-DICE-MAFW/issues">Open a ProFire issue on GitHub</a>
+        <p class="next">If you own a Fast Track Ultra 8R, Ultra, C400 or C600, come and take part in the USB driver. Tell us which model you have and which Mac and macOS you use.</p>
         <a class="main" href="https://github.com/bhsardinha/openaudio/issues">Open a Fast Track issue on GitHub</a>
       </div>
     </div>
@@ -308,7 +360,7 @@
   <div class="wrap">
     <p>Created by Bernardo Sardinha, with Claude (Anthropic).</p>
     <p>The project&rsquo;s own work, this site included, is under the <a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/LICENSE">PolyForm Noncommercial License 1.0.0</a>. Third-party parts keep their own licenses.</p>
-    <p>This is an independent project, not made, endorsed or supported by M-Audio, inMusic, Avid, Apple, BridgeCo or Dream. Product names are trademarks of their owners. The original M-Audio software remains the property of its owners; the <a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/NOTICE.md">notice</a> lists what is included and what is not.</p>
+    <p>This is an independent project, not made, endorsed or supported by M-Audio, inMusic, Avid, Apple, BridgeCo or Dream. Product names are trademarks of their owners. The original M-Audio software remains the property of its owners; the notices of <a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/NOTICE.md">BeBoB MAFW</a> and <a href="https://github.com/bhsardinha/OA-DICE-MAFW/blob/main/NOTICE.md">DICE MAFW</a> say what belongs to whom.</p>
   </div>
 </footer>
 

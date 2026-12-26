@@ -188,7 +188,7 @@ figcaption { margin-top: 14px; font-size: .9375rem; line-height: 1.5; max-width:
   .side figcaption { margin-top: 8px; font-size: 1.0625rem; }
   .side b { display: block; margin-bottom: 10px; font-size: 1.375rem; line-height: 1.3; }
 }
-.models:has(#m1:checked, #u1:checked) .s1, .models:has(#m2:checked, #u2:checked) .s2, .models:has(#m3:checked, #u3:checked) .s3, .models:has(#m4:checked, #u4:checked) .s4 { visibility: visible; }
+.models:has(#m1:checked, #u1:checked, #d1:checked) .s1, .models:has(#m2:checked, #u2:checked, #d2:checked) .s2, .models:has(#m3:checked, #u3:checked, #d3:checked) .s3, .models:has(#m4:checked, #u4:checked) .s4 { visibility: visible; }
 
 .links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px; margin-top: 26px; }
 .links a { display: inline-block; padding-block: 11px; font-weight: 600; }
@@ -235,7 +235,7 @@ footer p + p { margin-top: .8em; }
   .port { width: 48px; }
   .stage img { aspect-ratio: auto; }
   .stage figure { visibility: visible; display: none; }
-  .models:has(#m1:checked, #u1:checked) .s1, .models:has(#m2:checked, #u2:checked) .s2, .models:has(#m3:checked, #u3:checked) .s3, .models:has(#m4:checked, #u4:checked) .s4 { display: block; }
+  .models:has(#m1:checked, #u1:checked, #d1:checked) .s1, .models:has(#m2:checked, #u2:checked, #d2:checked) .s2, .models:has(#m3:checked, #u3:checked, #d3:checked) .s3, .models:has(#m4:checked, #u4:checked) .s4 { display: block; }
 }
 @media (max-width: 420px) {
   .switch { flex-direction: column; }

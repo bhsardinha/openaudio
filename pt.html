@@ -208,7 +208,7 @@
             </figure>
             <figure class="s4 side">
               <img src="img/panel-ozonic.webp" width="647" height="615" loading="lazy" alt="Página Mixer do painel refeito, com uma Ozonic, no modo demo.">
-              <figcaption><b>4 entradas, 4 saídas, até 96&nbsp;kHz, num teclado de 37 teclas.</b> Um voluntário confirmou pela primeira vez numa Ozonic de verdade em dezembro de 2026. Imagem do modo demo.</figcaption>
+              <figcaption><b>4 entradas, 4 saídas, até 96&nbsp;kHz, num teclado de 37 teclas.</b> Imagem do modo demo.</figcaption>
             </figure>
           </div>
         </div>
@@ -218,6 +218,56 @@
           <li><a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/releases">Baixar uma versão</a></li>
           <li><a href="https://www.youtube.com/watch?v=8KF8jSjwMV0">Ver o vídeo de 76 segundos</a></li>
           <li><a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/docs/system-map/README.md">Ler as anotações da engenharia reversa (em inglês)</a></li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <header>
+          <svg class="port" viewBox="0 0 64 64" aria-hidden="true"><path d="M18 5h28a3 3 0 0 1 3 3v38L39 59H25L15 46V8a3 3 0 0 1 3-3z"/><path class="in" d="M27 14h10v32H27z"/></svg>
+          <div>
+            <h3>OpenAudio DICE MAFW</h3>
+            <p>A ProFire 2626 da M-Audio no macOS 10.13 ao 15, em Macs Intel</p>
+          </div>
+        </header>
+
+        <div class="project-body">
+          <div class="text">
+            <p>O software da M-Audio pra 2626 no Mac parou em 2014. O macOS bloqueia o driver, e tanto o painel de controle quanto o programa que carrega o seu roteamento na interface só existem em 32 bits. Sem esse programa, a 2626 até aparece num Mac mais novo, mas fica muda.</p>
+            <p>Esse não foi escrito do zero. É o driver da própria M-Audio com os defeitos corrigidos, entre eles a pane na hora de ligar o Mac e o silêncio depois de trocar a taxa de amostragem. O painel e o tal programa foram refeitos em 64 bits, e o painel continua com a cara do original. De novidade, tem seis presets de estúdio com guias de roteamento pra imprimir, desfazer e refazer, e um ícone na barra de menus.</p>
+          </div>
+          <div class="before">
+            <h4>Antes de instalar</h4>
+            <p>É experimental e feito em casa. O driver não é assinado e precisa da Proteção da Integridade do Sistema (SIP) desligada. O instalador tira o software ProFire da M-Audio, põe o nosso no lugar e mantém as suas configurações. Não funciona em Apple Silicon nem no macOS 26.</p>
+          </div>
+        </div>
+
+        <div class="models">
+          <fieldset>
+            <legend>Dê uma volta pelo painel</legend>
+            <input type="radio" name="dice-page" id="d1" checked><label for="d1">Mixer</label>
+            <input type="radio" name="dice-page" id="d2"><label for="d2">Router</label>
+            <input type="radio" name="dice-page" id="d3"><label for="d3">Settings</label>
+          </fieldset>
+          <div class="stage">
+            <figure class="s1 side">
+              <img src="img/panel-2626-mixer.webp" width="1400" height="941" loading="lazy" alt="Página Mixer do painel refeito da ProFire 2626: 18 canais com medidores, três fileiras de mandadas auxiliares, pan, mute, solo e faders.">
+              <figcaption><b>26 entradas, 26 saídas a 44,1 e 48&nbsp;kHz.</b> Oito prés, duas saídas de fone, duas portas ADAT e S/PDIF. O mixer que fica dentro da interface tem 18 canais e até sete mandadas auxiliares estéreo. Imagem com uma configuração de exemplo.</figcaption>
+            </figure>
+            <figure class="s2 side">
+              <img src="img/panel-2626-router.webp" width="1400" height="985" loading="lazy" alt="Página Router do painel: um menu de fonte pra cada par de saídas analógicas, ADAT e S/PDIF, as entradas ativas e a ordem dos canais de entrada.">
+              <figcaption><b>Uma fonte pra cada par de saídas.</b> Pode ser uma entrada, o mixer, uma mandada auxiliar ou canais que vêm do Mac. E é você quem escolhe em que ordem as entradas chegam na sua DAW. Imagem com uma configuração de exemplo.</figcaption>
+            </figure>
+            <figure class="s3 side">
+              <img src="img/panel-2626-settings.webp" width="1400" height="881" loading="lazy" alt="Página Settings do painel: fonte de clock, taxa de amostragem, porta óptica, knob de volume, medidores e modo standalone.">
+              <figcaption><b>Clock, knob de volume e modo standalone.</b> Dá pra escolher quais saídas o knob da frente controla e como a 2626 trabalha de conversor, sem computador nenhum ligado nela. Imagem com uma configuração de exemplo.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <ul class="links">
+          <li><a class="main" href="https://github.com/bhsardinha/OA-DICE-MAFW">Abrir o repositório</a></li>
+          <li><a href="https://github.com/bhsardinha/OA-DICE-MAFW/releases">Baixar uma versão</a></li>
+          <li><a href="https://github.com/bhsardinha/OA-DICE-MAFW/blob/main/docs/DRIVER.md">Ler o que estava errado no driver (em inglês)</a></li>
         </ul>
       </article>
 
@@ -236,9 +286,9 @@
           </div>
           <div class="before">
             <h4>Em que pé está</h4>
-            <p>Em desenvolvimento, e ainda não foi testado com uma interface de verdade. Até agora só rodou com interfaces emuladas, em Macs Intel com macOS 10.13.6 e 14.8.9. Se você tem uma dessas quatro, <a href="#join">pode ajudar a mudar isso</a>.</p>
+            <p>Em desenvolvimento, ainda sem versão pública. Se você tem uma dessas quatro, <a href="#join">venha participar</a>.</p>
             <h4>Antes de instalar</h4>
-            <p>É experimental e feito em casa. O driver não é assinado, precisa da Proteção da Integridade do Sistema (SIP) desligada e não pode rodar junto com o driver da própria M-Audio. O pacote até tem código pra Apple Silicon, mas ninguém testou ainda.</p>
+            <p>É experimental e feito em casa. O driver não é assinado, precisa da Proteção da Integridade do Sistema (SIP) desligada e não pode rodar junto com o driver da própria M-Audio.</p>
           </div>
         </div>
 
@@ -253,19 +303,19 @@
           <div class="stage">
             <figure class="s1 side">
               <img src="img/panel-ultra-8r.webp" width="1202" height="820" loading="lazy" alt="Página Mix do painel com uma Fast Track Ultra 8R, desenhada como uma mesa de som: oito entradas, oito canais que vêm do Mac, mandadas de efeito e a seção master.">
-              <figcaption><b>8 entradas, 8 saídas, até 96&nbsp;kHz.</b> Oito prés de microfone, duas saídas de fone, S/PDIF e MIDI. O painel tem dois visuais; este é o de mesa de som. Ainda não testado numa interface de verdade. Imagem do modo demo.</figcaption>
+              <figcaption><b>8 entradas, 8 saídas, até 96&nbsp;kHz.</b> Oito prés de microfone, duas saídas de fone, S/PDIF e MIDI. O painel tem dois visuais; este é o de mesa de som. Imagem do modo demo.</figcaption>
             </figure>
             <figure class="s2 side">
               <img src="img/panel-ultra.webp" width="1264" height="820" loading="lazy" alt="Página Mix do painel com uma Fast Track Ultra, no visual flat.">
-              <figcaption><b>8 entradas, 8 saídas, até 96&nbsp;kHz.</b> Quatro prés de microfone, duas saídas de fone, S/PDIF e MIDI. É o mesmo mixer, no visual flat do painel. Ainda não testado numa interface de verdade. Imagem do modo demo.</figcaption>
+              <figcaption><b>8 entradas, 8 saídas, até 96&nbsp;kHz.</b> Quatro prés de microfone, duas saídas de fone, S/PDIF e MIDI. É o mesmo mixer, no visual flat do painel. Imagem do modo demo.</figcaption>
             </figure>
             <figure class="s3 side">
               <img src="img/panel-c400.webp" width="904" height="820" loading="lazy" alt="Página Mix do painel com uma Fast Track C400: quatro entradas e seis canais que vêm do Mac.">
-              <figcaption><b>4 entradas, 6 saídas, até 96&nbsp;kHz.</b> Dois prés de microfone, três mixes estéreo, uma saída de fone, S/PDIF e MIDI. Ainda não testado numa interface de verdade. Imagem do modo demo.</figcaption>
+              <figcaption><b>4 entradas, 6 saídas, até 96&nbsp;kHz.</b> Dois prés de microfone, três mixes estéreo, uma saída de fone, S/PDIF e MIDI. Imagem do modo demo.</figcaption>
             </figure>
             <figure class="s4 side">
               <img src="img/panel-c600.webp" width="1144" height="820" loading="lazy" alt="Página Settings do painel com uma Fast Track C600: clock, latência, knob master e as teclas que os botões Multi e de transporte mandam.">
-              <figcaption><b>6 entradas, 8 saídas, até 96&nbsp;kHz.</b> Quatro prés de microfone, duas saídas de fone, S/PDIF e MIDI. Em Settings você escolhe o que o knob master controla e quais teclas os botões da frente mandam. Ainda não testado numa interface de verdade. Imagem do modo demo.</figcaption>
+              <figcaption><b>6 entradas, 8 saídas, até 96&nbsp;kHz.</b> Quatro prés de microfone, duas saídas de fone, S/PDIF e MIDI. Em Settings você escolhe o que o knob master controla e quais teclas os botões da frente mandam. Imagem do modo demo.</figcaption>
             </figure>
           </div>
         </div>
@@ -280,7 +330,7 @@
       <dl>
         <div><dt><a href="https://github.com/torvalds/linux/tree/master/sound/firewire/bebob">ALSA snd-bebob</a></dt><dd>O driver do kernel Linux pras interfaces BeBoB, incluindo as da M-Audio.</dd></div>
         <div><dt><a href="https://github.com/alsa-project/snd-firewire-ctl-services">snd-firewire-ctl-services</a></dt><dd>O trabalho do ALSA pra preservar os protocolos de controle dos equipamentos de áudio FireWire.</dd></div>
-        <div><dt><a href="https://github.com/ojsl1/libffado">FFADO</a></dt><dd>Áudio FireWire no Linux, com um mixer que já atendia esses quatro modelos da M-Audio.</dd></div>
+        <div><dt><a href="https://github.com/ojsl1/libffado">FFADO</a></dt><dd>Áudio FireWire no Linux, com mixers que já atendiam a ProFire 2626 e os quatro modelos do nosso driver BeBoB.</dd></div>
         <div><dt><a href="https://github.com/mbprado/macfw">macfw</a></dt><dd>Um projeto independente pra macOS que cuida da FireWire 410 e da 1814, com painel de controle próprio.</dd></div>
         <div><dt><a href="https://github.com/apple-oss-distributions/IOFireWireFamily">IOFireWireFamily</a></dt><dd>O código que a própria Apple publicou da parte de FireWire do macOS.</dd></div>
         <div><dt><a href="https://ghidra-sre.org">Ghidra</a></dt><dd>A ferramenta de engenharia reversa que a gente usou pra ler os drivers originais.</dd></div>
@@ -298,7 +348,9 @@
       <div>
         <p>Se você tem uma FireWire 1814, Audiophile, 410 ou Ozonic, baixe, teste e conte pra gente o que deu. Se a sua é uma FireWire Solo, ProFire Lightbridge, ProjectMix I/O ou NRV10, ela ainda não é suportada, e sem alguém que tenha uma não tem como.</p>
         <a class="main" href="https://github.com/bhsardinha/OA-BeBoB-MAFW/issues">Abrir uma issue de FireWire no GitHub</a>
-        <p class="next">Se você tem uma Fast Track Ultra 8R, Ultra, C400 ou C600, pode ser a primeira pessoa a rodar o nosso driver USB numa de verdade. Diga pra gente qual é o modelo, qual é o seu Mac e qual macOS você usa.</p>
+        <p class="next">Se você tem uma ProFire 2626, instale e conte pra gente como ela está rodando, em qual Mac e em qual macOS.</p>
+        <a class="main" href="https://github.com/bhsardinha/OA-DICE-MAFW/issues">Abrir uma issue de ProFire no GitHub</a>
+        <p class="next">Se você tem uma Fast Track Ultra 8R, Ultra, C400 ou C600, venha participar do driver USB. Diga pra gente qual é o modelo, qual é o seu Mac e qual macOS você usa.</p>
         <a class="main" href="https://github.com/bhsardinha/openaudio/issues">Abrir uma issue de Fast Track no GitHub</a>
       </div>
     </div>
@@ -309,7 +361,7 @@
   <div class="wrap">
     <p>Criado por Bernardo Sardinha, com o Claude (Anthropic).</p>
     <p>O que é do próprio projeto, inclusive este site, está sob a <a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/LICENSE">PolyForm Noncommercial License 1.0.0</a>. O que é de terceiros continua com a licença original.</p>
-    <p>Este é um projeto independente. Não foi feito, endossado nem tem suporte da M-Audio, inMusic, Avid, Apple, BridgeCo ou Dream. Os nomes dos produtos são marcas dos seus donos. O software original da M-Audio continua sendo dos donos dele; o <a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/NOTICE.md">aviso (em inglês)</a> lista o que está incluído e o que não está.</p>
+    <p>Este é um projeto independente. Não foi feito, endossado nem tem suporte da M-Audio, inMusic, Avid, Apple, BridgeCo ou Dream. Os nomes dos produtos são marcas dos seus donos. O software original da M-Audio continua sendo dos donos dele; os avisos do <a href="https://github.com/bhsardinha/OA-BeBoB-MAFW/blob/main/NOTICE.md">BeBoB MAFW</a> e do <a href="https://github.com/bhsardinha/OA-DICE-MAFW/blob/main/NOTICE.md">DICE MAFW</a> (em inglês) dizem o que é de quem.</p>
   </div>
 </footer>
 
